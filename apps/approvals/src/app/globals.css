@@ -1,0 +1,49 @@
+/* SPDX-License-Identifier: Apache-2.0 */
+/* Copyright 2026 Rajan Agarwal */
+@import "tailwindcss";
+
+/*
+ * Tokens from docs/approvals/03-design-system.md §2–3 with the D-028/D-041
+ * amendments applied (text-tertiary #63676F; red-700 darkened to separate from
+ * the stamp by lightness). Memo paper, hairlines, 2px radius, no elevation.
+ */
+:root {
+  --memo-0: #fbfaf7;
+  --memo-1: #f4f2ec;
+  --memo-2: #ece9e0;
+  --rule-1: #dcd8cc;
+  --rule-2: #b8b3a3;
+  --ink-900: #20242b;
+  --ink-700: #4a4f58;
+  --stamp-700: #8c3041;
+  --stamp-800: #712632;
+  --stamp-050: #f6e9eb;
+  --green-700: #245a41;
+  --green-050: #e8f1ec;
+  --amber-700: #7a5300;
+  --amber-050: #f6eeda;
+  --red-700: #7a241c;
+  --red-050: #f6e8e5;
+  --blue-700: #2f5d7c;
+
+  --bg-page: var(--memo-0);
+  --bg-surface: var(--memo-1);
+  --bg-inset: var(--memo-2);
+  --text-primary: var(--ink-900);
+  --text-secondary: var(--ink-700);
+  --text-tertiary: #63676f;
+  --border-default: var(--rule-1);
+  --border-strong: var(--rule-2);
+  --accent: var(--stamp-700);
+  --focus-ring: var(--blue-700);
+}
+
+html {
+  background: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-public-sans), system-ui, sans-serif;
+}
+
+.mono {
+  font-family: var(--font-plex-mono), ui-monospace, monospace;
+}

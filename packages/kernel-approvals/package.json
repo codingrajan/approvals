@@ -1,0 +1,25 @@
+{
+  "name": "@newideas/kernel-approvals",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "author": "Rajan Agarwal (https://github.com/codingrajan)",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/core/index.ts",
+    "./store": "./src/store/index.ts",
+    "./export": "./src/export/index.ts",
+    "./chain": "./src/entries/chain.ts",
+    "./audit": "./src/entries/audit.ts",
+    "./sql": "./sql/audit_events.v1.sql"
+  },
+  "scripts": {
+    "build": "tsc --noEmit -p .",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "typescript": "^5",
+    "vitest": "^3"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "display_information": {
+    "name": "Approvals",
+    "description": "Request and approval chains with a tamper-evident log (unfinished)."
+  },
+  "features": {
+    "bot_user": { "display_name": "Approvals", "always_online": false },
+    "slash_commands": [
+      {
+        "command": "/approve",
+        "url": "https://APPROVALS_HOST/api/slack",
+        "description": "Requests (not built yet)",
+        "should_escape": false
+      }
+    ]
+  },
+  "oauth_config": {
+    "scopes": { "bot": ["commands", "chat:write", "users:read"] }
+  },
+  "settings": {
+    "interactivity": { "is_enabled": true, "request_url": "https://APPROVALS_HOST/api/slack" },
+    "org_deploy_enabled": false,
+    "socket_mode_enabled": false,
+    "token_rotation_enabled": false
+  }
+}

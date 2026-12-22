@@ -1,0 +1,27 @@
+{
+  "name": "approvals-repo",
+  "description": "Groundwork for a Slack approval app: templates, approval routes, database rules and a tamper-evident log. Does not work in Slack yet.",
+  "private": true,
+  "license": "Apache-2.0",
+  "author": "Rajan Agarwal (https://github.com/codingrajan)",
+  "homepage": "https://github.com/codingrajan/approvals",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codingrajan/approvals.git"
+  },
+  "packageManager": "pnpm@11.24.0",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "pnpm --filter approvals dev",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "test": "pnpm -r test",
+    "build": "pnpm -r build",
+    "test:db": "bash scripts/migration-probe/run.sh . --product approvals"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1"
+  }
+}

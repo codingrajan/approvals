@@ -1,0 +1,79 @@
+[
+  {
+    "id": "7f3c2a10-0000-4000-8000-000000000301",
+    "ref": "APR-0146",
+    "template_id": "7f3c2a10-0000-4000-8000-000000000201",
+    "template_version": 3,
+    "requester_person_id": "7f3c2a10-0000-4000-8000-000000000104",
+    "submitted_via": "slack",
+    "fields": {
+      "vendor": "Kiln & Co. Printers",
+      "cost_centre": "Operations",
+      "gl_line": "6120 Printing & stationery",
+      "needed_by": "2026-09-18",
+      "justification": "Client onboarding kits, 40 units."
+    },
+    "amount": 18000,
+    "currency": "INR",
+    "fx_rate": null,
+    "fx_date": null,
+    "recurring": false,
+    "annualised": null,
+    "chain_snapshot": {
+      "template_version": 3,
+      "route": 0,
+      "manager_map_as_at": "2026-09-09",
+      "steps": [
+        {
+          "step": 1,
+          "person_id": "7f3c2a10-0000-4000-8000-000000000102",
+          "resolved_from": "requester_manager"
+        }
+      ]
+    },
+    "state": "open",
+    "current_step": 1
+  },
+  {
+    "id": "7f3c2a10-0000-4000-8000-000000000302",
+    "ref": "APR-0147",
+    "template_id": "7f3c2a10-0000-4000-8000-000000000201",
+    "template_version": 3,
+    "requester_person_id": "7f3c2a10-0000-4000-8000-000000000103",
+    "submitted_via": "slack",
+    "fields": {
+      "vendor": "Northwind Design Tools (annual seats, billed monthly)",
+      "cost_centre": "Design",
+      "gl_line": "6340 Software subscriptions",
+      "quote": "https://vendor.example/quotes/Q-88213",
+      "justification": "Six design seats for the brand refresh."
+    },
+    "amount": 1200,
+    "currency": "USD",
+    "fx_rate": 83.42,
+    "fx_date": "2026-09-10",
+    "recurring": true,
+    "annualised": 14400,
+    "base_equivalent": { "amount": 100104, "annualised": 1201248, "currency": "INR" },
+    "chain_snapshot": {
+      "template_version": 3,
+      "route": 1,
+      "threshold_basis": "annualised",
+      "manager_map_as_at": "2026-09-09",
+      "steps": [
+        {
+          "step": 1,
+          "person_id": "7f3c2a10-0000-4000-8000-000000000102",
+          "resolved_from": "requester_manager"
+        },
+        {
+          "step": 2,
+          "person_id": "7f3c2a10-0000-4000-8000-000000000101",
+          "resolved_from": "person"
+        }
+      ]
+    },
+    "state": "open",
+    "current_step": 1
+  }
+]

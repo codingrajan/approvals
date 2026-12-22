@@ -1,0 +1,214 @@
+[
+  {
+    "id": "7f3c2a10-0000-4000-8000-000000000201",
+    "name": "Spend request",
+    "state": "published",
+    "version": 3,
+    "fields": [
+      {
+        "key": "vendor",
+        "type": "short_text",
+        "label": "Vendor",
+        "required": true
+      },
+      {
+        "key": "amount",
+        "type": "amount",
+        "label": "Amount",
+        "required": true,
+        "currencies": ["INR", "USD"],
+        "recurring_allowed": true,
+        "threshold_basis": "annualised"
+      },
+      {
+        "key": "cost_centre",
+        "type": "select",
+        "label": "Cost centre",
+        "required": true,
+        "options": ["Design", "Engineering", "Operations", "Sales"]
+      },
+      {
+        "key": "gl_line",
+        "type": "short_text",
+        "label": "GL / budget line",
+        "required": true
+      },
+      {
+        "key": "needed_by",
+        "type": "date",
+        "label": "Needed by",
+        "required": false
+      },
+      {
+        "key": "quote",
+        "type": "link",
+        "label": "Quote or invoice (link)",
+        "required": false,
+        "help": "Supporting documents by reference — no uploads (D-015)."
+      },
+      {
+        "key": "justification",
+        "type": "long_text",
+        "label": "Why",
+        "required": true
+      }
+    ],
+    "routes": [
+      {
+        "below": 50000,
+        "steps": [
+          {
+            "seats": [
+              {
+                "target": {
+                  "kind": "requester_manager"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "at_least": 50000,
+        "steps": [
+          {
+            "seats": [
+              {
+                "target": {
+                  "kind": "requester_manager"
+                }
+              }
+            ]
+          },
+          {
+            "seats": [
+              {
+                "target": {
+                  "kind": "person",
+                  "person_id": "7f3c2a10-0000-4000-8000-000000000101"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "reminder_cadence": {
+      "every_hours": 48,
+      "max": 2,
+      "working_hours_aware": true
+    }
+  },
+  {
+    "id": "7f3c2a10-0000-4000-8000-000000000202",
+    "name": "PTO request",
+    "state": "published",
+    "version": 1,
+    "fields": [
+      {
+        "key": "leave_type",
+        "type": "select",
+        "label": "Type",
+        "required": true,
+        "options": ["Annual", "Sick", "Unpaid"]
+      },
+      {
+        "key": "from",
+        "type": "date",
+        "label": "From",
+        "required": true
+      },
+      {
+        "key": "to",
+        "type": "date",
+        "label": "To",
+        "required": true
+      },
+      {
+        "key": "cover",
+        "type": "short_text",
+        "label": "Who covers",
+        "required": false
+      }
+    ],
+    "routes": [
+      {
+        "steps": [
+          {
+            "seats": [
+              {
+                "target": {
+                  "kind": "requester_manager"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "reminder_cadence": {
+      "every_hours": 48,
+      "max": 2,
+      "working_hours_aware": true
+    }
+  },
+  {
+    "id": "7f3c2a10-0000-4000-8000-000000000203",
+    "name": "Content sign-off",
+    "state": "published",
+    "version": 1,
+    "fields": [
+      {
+        "key": "title",
+        "type": "short_text",
+        "label": "Title",
+        "required": true
+      },
+      {
+        "key": "draft",
+        "type": "link",
+        "label": "Draft (link)",
+        "required": true
+      },
+      {
+        "key": "publish_on",
+        "type": "date",
+        "label": "Publish on",
+        "required": true
+      },
+      {
+        "key": "notes",
+        "type": "long_text",
+        "label": "Notes for reviewers",
+        "required": false
+      }
+    ],
+    "routes": [
+      {
+        "steps": [
+          {
+            "seats": [
+              {
+                "target": {
+                  "kind": "person",
+                  "person_id": "7f3c2a10-0000-4000-8000-000000000102"
+                }
+              },
+              {
+                "target": {
+                  "kind": "person",
+                  "person_id": "7f3c2a10-0000-4000-8000-000000000104"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "reminder_cadence": {
+      "every_hours": 24,
+      "max": 2,
+      "working_hours_aware": true
+    }
+  }
+]

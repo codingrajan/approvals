@@ -1,0 +1,47 @@
+[
+  {
+    "id": "7f3c2a10-0000-4000-8000-000000000101",
+    "slack_user_id": "U07AVERMA",
+    "email": "anita.verma@tallyfold.example",
+    "display_name": "Anita Verma",
+    "manager_person_id": "7f3c2a10-0000-4000-8000-000000000101",
+    "note": "the self-resolving edge: the founder's manager entry is herself (publish validation flags it, D-028)"
+  },
+  {
+    "id": "7f3c2a10-0000-4000-8000-000000000102",
+    "slack_user_id": "U07RSHARM",
+    "email": "rohan.sharma@tallyfold.example",
+    "display_name": "Rohan Sharma",
+    "manager_person_id": "7f3c2a10-0000-4000-8000-000000000101"
+  },
+  {
+    "id": "7f3c2a10-0000-4000-8000-000000000103",
+    "slack_user_id": "U07PNAIR0",
+    "email": "priya.nair@tallyfold.example",
+    "display_name": "Priya Nair",
+    "manager_person_id": "7f3c2a10-0000-4000-8000-000000000102"
+  },
+  {
+    "id": "7f3c2a10-0000-4000-8000-000000000104",
+    "slack_user_id": "U07AMEHTA",
+    "email": "arjun.mehta@tallyfold.example",
+    "display_name": "Arjun Mehta",
+    "manager_person_id": "7f3c2a10-0000-4000-8000-000000000102"
+  },
+  {
+    "id": "7f3c2a10-0000-4000-8000-000000000105",
+    "slack_user_id": "U07DKAPOO",
+    "email": "dev.kapoor@tallyfold.example",
+    "display_name": "Dev Kapoor",
+    "manager_person_id": null,
+    "note": "no manager entry yet (joined this week): a requester's-manager step resolves to the workspace fallback"
+  },
+  {
+    "id": "7f3c2a10-0000-4000-8000-000000000106",
+    "slack_user_id": "U07KIYER0",
+    "email": "kavya.iyer@tallyfold.example",
+    "display_name": "Kavya Iyer",
+    "manager_person_id": "7f3c2a10-0000-4000-8000-000000000101",
+    "note": "ops lead; the named manager-map fallback, so never a chain seat (D-028)"
+  }
+]

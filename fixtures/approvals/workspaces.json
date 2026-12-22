@@ -1,0 +1,18 @@
+[
+  {
+    "id": "7f3c2a10-0000-4000-8000-000000000001",
+    "name": "Tallyfold Studio Pvt Ltd",
+    "slack_team_id": "T07TALLYF",
+    "base_currency": "INR",
+    "plan": "company",
+    "settings": {
+      "timezone": "Asia/Kolkata",
+      "working_hours": {
+        "start": "09:30",
+        "end": "18:30",
+        "days": ["mon", "tue", "wed", "thu", "fri"]
+      },
+      "manager_fallback_person_id": "7f3c2a10-0000-4000-8000-000000000106"
+    }
+  }
+]
