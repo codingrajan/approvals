@@ -10,8 +10,11 @@ The groundwork for a Slack app that sends requests through an approval chain. Cr
 
 - **Request templates:** spend, time off and content sign-off, with six field types. One definition produces both the Slack
   form and a web form.
-- **Approval routes:** steps by amount band, managers, named people and delegates, checked before publishing and turned
-  into a [`kernel-approvals`](packages/kernel-approvals) chain. Nothing runs those chains yet.
+- **Approval routes:** steps by amount band, managers, named people and delegates, with code that turns them into a
+  [`kernel-approvals`](packages/kernel-approvals) chain. Nothing runs those chains yet.
+- **Route checks, only partly connected:** when a template is published, the database checks that each route is complete and
+  names people from the same workspace. A fuller checker, `validateRoutes` in `apps/approvals/src/chains/routes.ts`, is
+  written and tested, but nothing calls it yet.
 - **People:** managers and out-of-office delegates
 - **Database:** tables, access rules that separate workspaces, unchangeable published templates and a hash-chained audit log
 - **Slack request signature check**, and a manifest asking for only `commands`, `chat:write` and `users:read`
